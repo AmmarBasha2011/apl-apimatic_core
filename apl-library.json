@@ -1,0 +1,20 @@
+{
+  "name": "apimatic_core",
+  "package": "apimatic-core",
+  "version": "1.0.0",
+  "title": "مكتبة apimatic_core — مكتبة apimatic_core للغة APL للغة APL",
+  "description": "مكتبة apimatic_core للغة APL. كلمات عربية للغة APL تلف حزمة apimatic_core.",
+  "entry": "apimatic_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "apimatic-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "apimatic_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-apimatic_core"
+}
